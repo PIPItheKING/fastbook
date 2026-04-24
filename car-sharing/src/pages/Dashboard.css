@@ -1,0 +1,149 @@
+.dashboard-wrap {
+  padding: 1.5rem;
+  direction: rtl;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.dashboard-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.2rem;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.dashboard-header h2 {
+  margin: 0;
+  font-size: 1.5rem;
+  color: #333;
+}
+
+.new-btn {
+  background: linear-gradient(135deg, #6C63FF, #f5576c);
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 0.55rem 1.2rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.new-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(108,99,255,0.35);
+}
+
+.calendar-box {
+  background: white;
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+  overflow: hidden;
+}
+
+/* FullCalendar tweaks */
+.fc .fc-button {
+  background: linear-gradient(135deg, #6C63FF, #a78bfa) !important;
+  border: none !important;
+  border-radius: 8px !important;
+  font-weight: 600 !important;
+}
+.fc .fc-button-active,
+.fc .fc-button:hover {
+  background: linear-gradient(135deg, #f5576c, #6C63FF) !important;
+}
+.fc .fc-toolbar-title {
+  font-weight: 800;
+  color: #333;
+}
+.fc-event {
+  border-radius: 6px !important;
+  font-size: 0.82rem !important;
+  font-weight: 600 !important;
+  cursor: pointer;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 1rem;
+}
+
+.modal-card {
+  background: white;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 360px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.25);
+  direction: rtl;
+  position: relative;
+  animation: popIn 0.2s ease;
+}
+
+@keyframes popIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to   { transform: scale(1);   opacity: 1; }
+}
+
+.modal-color-bar {
+  height: 6px;
+}
+
+.modal-close {
+  position: absolute;
+  top: 0.6rem;
+  left: 0.8rem;
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+  color: #888;
+}
+
+.modal-body {
+  padding: 1.2rem 1.4rem 1.4rem;
+}
+
+.modal-user {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  margin-bottom: 0.6rem;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.modal-reason {
+  color: #555;
+  font-style: italic;
+  margin: 0 0 0.8rem;
+  line-height: 1.5;
+}
+
+.modal-time {
+  font-size: 0.9rem;
+  color: #888;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .dashboard-wrap { padding: 1rem 0.75rem; }
+  .calendar-box { padding: 0.5rem; }
+}
